@@ -1,0 +1,6 @@
+{
+  "name": "Reading Companion",
+  "description": "An interactive, AI-powered reading tutor and storytelling platform that guides children through adaptive reading paths and helps parents monitor their comprehension and vocabulary growth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

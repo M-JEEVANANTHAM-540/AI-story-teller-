@@ -1,0 +1,230 @@
+{
+  "users": [
+    {
+      "id": "579qkfc56",
+      "username": "Jeeva",
+      "email": "mjeevanantham540@gmail.com",
+      "role": "child",
+      "gradeLevel": "2nd",
+      "createdAt": "2026-07-15T19:37:31.602Z",
+      "passwordHash": "$2b$10$dUnIlUnDe3U0qu9kYtPTa.aO.bXEJkgy/V0BHdg7/k84v0jRYxHXa"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "jr30xmj3d",
+      "userId": "579qkfc56",
+      "storyTitle": "A funny little penguin who wants to fly to the moon",
+      "theme": "A funny little penguin who wants to fly to the moon",
+      "gradeLevel": "2nd",
+      "difficulty": 5,
+      "currentSectionIndex": 2,
+      "sections": [
+        {
+          "index": 0,
+          "storyText": "A long time ago, a magical bird named Skye flew over a mountain of whispers. Skye had feathers that glowed with all the colors of the rainbow. Skye was searching for a lost songbook to share with the forest.",
+          "vocabulary": {
+            "word": "Magical",
+            "explanation": "Having special, mysterious, and wonderful powers.",
+            "example": "The wizard used his magical wand to light the lantern.",
+            "explained": false
+          },
+          "question": {
+            "question": "What makes Skye's feathers so special?",
+            "attempts": 1,
+            "answer": "rainbow colours",
+            "feedback": "Fantastic job! That is absolutely correct! You are an amazing reader! 🎉",
+            "isCorrect": true
+          }
+        },
+        {
+          "index": 1,
+          "storyText": "Skye landed on a soft mossy rock and heard a sweet melody. A little frog named Pip was humming the tune. Pip told Skye that the wind had carried the songbook to the highest mountaintop.",
+          "vocabulary": {
+            "word": "Melody",
+            "explanation": "A sweet, musical tune or song.",
+            "example": "The bird sang a sweet melody in the morning.",
+            "explained": false
+          },
+          "question": {
+            "question": "Who was humming the sweet melody?",
+            "attempts": 1,
+            "answer": "rainbow colours",
+            "feedback": "Fantastic job! That is absolutely correct! You are an amazing reader! 🎉",
+            "isCorrect": true
+          }
+        },
+        {
+          "index": 2,
+          "storyText": "Skye thanked Pip and soared high above the clouds. At the top of the mountain, under a warm sunbeam, lay the golden songbook. Skye sang a beautiful song, filling the whole valley with joy.",
+          "vocabulary": {
+            "word": "Soared",
+            "explanation": "To fly or rise high up in the air very smoothly.",
+            "example": "The big eagle soared high above the green forest.",
+            "explained": false
+          },
+          "question": {
+            "question": "Where did Skye find the golden songbook?",
+            "attempts": 1,
+            "answer": "rainbow colours",
+            "feedback": "Fantastic job! That is absolutely correct! You are an amazing reader! 🎉",
+            "isCorrect": true
+          }
+        }
+      ],
+      "completed": true,
+      "score": 30,
+      "updatedAt": "2026-07-15T19:39:42.832Z"
+    }
+  ],
+  "activityLogs": [
+    {
+      "id": "tutnqolos",
+      "userId": "579qkfc56",
+      "type": "story_completed",
+      "storyTitle": "System Badge",
+      "details": {
+        "badgeTitle": "First Steps"
+      },
+      "timestamp": "2026-07-15T19:37:31.610Z"
+    },
+    {
+      "userId": "579qkfc56",
+      "type": "story_started",
+      "storyTitle": "A funny little penguin who wants to fly to the moon",
+      "details": {
+        "sectionIndex": 0
+      },
+      "id": "tbl8oxtan",
+      "timestamp": "2026-07-15T19:38:13.312Z"
+    },
+    {
+      "userId": "579qkfc56",
+      "type": "question_answered",
+      "storyTitle": "A funny little penguin who wants to fly to the moon",
+      "details": {
+        "sectionIndex": 0,
+        "question": "What makes Skye's feathers so special?",
+        "isCorrect": true
+      },
+      "id": "mv4ywlgd8",
+      "timestamp": "2026-07-15T19:38:54.371Z"
+    },
+    {
+      "userId": "579qkfc56",
+      "type": "story_started",
+      "storyTitle": "A funny little penguin who wants to fly to the moon",
+      "details": {
+        "sectionIndex": 1
+      },
+      "id": "3q5nyfmsk",
+      "timestamp": "2026-07-15T19:38:54.386Z"
+    },
+    {
+      "userId": "579qkfc56",
+      "type": "question_answered",
+      "storyTitle": "A funny little penguin who wants to fly to the moon",
+      "details": {
+        "sectionIndex": 1,
+        "question": "Who was humming the sweet melody?",
+        "isCorrect": true
+      },
+      "id": "sz1ih6trz",
+      "timestamp": "2026-07-15T19:39:18.097Z"
+    },
+    {
+      "userId": "579qkfc56",
+      "type": "story_started",
+      "storyTitle": "A funny little penguin who wants to fly to the moon",
+      "details": {
+        "sectionIndex": 2
+      },
+      "id": "cs7l65pjm",
+      "timestamp": "2026-07-15T19:39:18.106Z"
+    },
+    {
+      "userId": "579qkfc56",
+      "type": "question_answered",
+      "storyTitle": "A funny little penguin who wants to fly to the moon",
+      "details": {
+        "sectionIndex": 2,
+        "question": "Where did Skye find the golden songbook?",
+        "isCorrect": true
+      },
+      "id": "drw2up35c",
+      "timestamp": "2026-07-15T19:39:42.829Z"
+    },
+    {
+      "userId": "579qkfc56",
+      "type": "story_completed",
+      "storyTitle": "A funny little penguin who wants to fly to the moon",
+      "details": {
+        "sectionIndex": 2
+      },
+      "id": "u2nhqasot",
+      "timestamp": "2026-07-15T19:39:42.834Z"
+    },
+    {
+      "id": "ruy8xo6ac",
+      "userId": "579qkfc56",
+      "type": "story_completed",
+      "storyTitle": "System Badge",
+      "details": {
+        "badgeTitle": "First Adventure Complete"
+      },
+      "timestamp": "2026-07-15T19:39:42.842Z"
+    }
+  ],
+  "vocabularyWords": [
+    {
+      "userId": "579qkfc56",
+      "word": "Magical",
+      "explanation": "Having special, mysterious, and wonderful powers.",
+      "example": "The wizard used his magical wand to light the lantern.",
+      "storyTitle": "A funny little penguin who wants to fly to the moon",
+      "mastered": false,
+      "id": "y9aho9nmo",
+      "learnedAt": "2026-07-15T19:38:13.315Z"
+    },
+    {
+      "userId": "579qkfc56",
+      "word": "Melody",
+      "explanation": "A sweet, musical tune or song.",
+      "example": "The bird sang a sweet melody in the morning.",
+      "storyTitle": "A funny little penguin who wants to fly to the moon",
+      "mastered": false,
+      "id": "zqjei9k8m",
+      "learnedAt": "2026-07-15T19:38:54.382Z"
+    },
+    {
+      "userId": "579qkfc56",
+      "word": "Soared",
+      "explanation": "To fly or rise high up in the air very smoothly.",
+      "example": "The big eagle soared high above the green forest.",
+      "storyTitle": "A funny little penguin who wants to fly to the moon",
+      "mastered": false,
+      "id": "ra7ixuvde",
+      "learnedAt": "2026-07-15T19:39:18.103Z"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "rnslvl3xl",
+      "userId": "579qkfc56",
+      "badgeId": "first_steps",
+      "title": "First Steps",
+      "description": "Signed up for Reading Companion and ready for adventure!",
+      "icon": "compass",
+      "unlockedAt": "2026-07-15T19:37:31.610Z"
+    },
+    {
+      "id": "e7t9htcmd",
+      "userId": "579qkfc56",
+      "badgeId": "first_story",
+      "title": "First Adventure Complete",
+      "description": "Successfully completed your very first reading adventure! Keep going!",
+      "icon": "book",
+      "unlockedAt": "2026-07-15T19:39:42.842Z"
+    }
+  ]
+}
